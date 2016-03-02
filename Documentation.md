@@ -1,5 +1,3 @@
-# Documentation
-
 An UML class diagram that describes project design and architecture is shown
 below.
 
